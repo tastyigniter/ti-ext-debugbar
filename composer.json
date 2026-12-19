@@ -9,17 +9,17 @@
         }
     ],
     "require": {
-        "barryvdh/laravel-debugbar": "~3.0",
-        "barryvdh/laravel-ide-helper": "^v3.0.0",
+        "barryvdh/laravel-ide-helper": "^3.7",
+        "fruitcake/laravel-debugbar": "^4.4",
         "itsgoingd/clockwork": "^5.0",
-        "tastyigniter/core": "^v4.0"
+        "tastyigniter/core": "^v4.6"
     },
     "require-dev": {
         "laravel/pint": "^1.2",
         "larastan/larastan": "^3.0",
         "sampoyigi/testbench": "^1.0",
-        "pestphp/pest-plugin-laravel": "^3.0",
-        "rector/rector": "^2.0"
+        "pestphp/pest-plugin-laravel": "^4.0",
+        "rector/rector": "^2.9.4"
     },
     "autoload": {
         "psr-4": {
@@ -39,8 +39,8 @@
         },
         "laravel": {
             "dont-discover": [
-                "barryvdh/laravel-debugbar",
                 "barryvdh/laravel-ide-helper",
+                "fruitcake/laravel-debugbar",
                 "itsgoingd/clockwork"
             ]
         },

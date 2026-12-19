@@ -7,7 +7,7 @@
 
 ## Introduction
 
-The TastyIgniter DebugBar extension a seamless integration of [barryvdh/laravel-debugbar](https://github.com/barryvdh/laravel-debugbar) and [ide-helper](https://github.com/barryvdh/laravel-ide-helper), is a powerful tool for developers. It provides a convenient way to profile your TastyIgniter application and generate helper files for IDEs, making local development a breeze.
+The TastyIgniter DebugBar extension, a seamless integration of [fruitcake/laravel-debugbar](https://github.com/fruitcake/laravel-debugbar) and [ide-helper](https://github.com/barryvdh/laravel-ide-helper), is a powerful tool for developers. It provides a convenient way to profile your TastyIgniter application and generate helper files for IDEs, making local development a breeze.
 
 ## Features
 
