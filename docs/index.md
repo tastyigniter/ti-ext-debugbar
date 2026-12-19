@@ -18,9 +18,7 @@ The DebugBar extension integrates the Laravel Debugbar into TastyIgniter, provid
 
 To enable the DebugBar, set `DEBUGBAR_ENABLED` to `true` in your `.env` file. Once enabled, the DebugBar will appear at the bottom of all admin pages. Please note, you must be logged in as an admin to view the DebugBar on the frontend.
 
-For more information on how to use or configure the DebugBar, refer to the [Laravel Debugbar documentation](https://github.com/barryvdh/laravel-debugbar)
-
-For more information on how to use or configure the DebugBar, refer to the [Laravel Debugbar documentation](https://github.com/barryvdh/laravel-debugbar)
+For more information on how to use or configure the DebugBar, refer to the [Laravel Debugbar documentation](https://github.com/fruitcake/laravel-debugbar)
 
 ## Usage
 
