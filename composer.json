@@ -12,7 +12,7 @@
         "barryvdh/laravel-ide-helper": "^3.7",
         "fruitcake/laravel-debugbar": "^4.4",
         "itsgoingd/clockwork": "^5.0",
-        "tastyigniter/core": "^v4.6"
+        "tastyigniter/core": "5.x-dev as 5.0"
     },
     "require-dev": {
         "laravel/pint": "^1.2",
