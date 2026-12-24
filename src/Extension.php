@@ -31,7 +31,12 @@ class Extension extends BaseExtension
 
         $this->app->register(IdeHelperServiceProvider::class);
         $this->app->register(ServiceProvider::class);
-        $this->app->register(ClockworkServiceProvider::class);
+
+        // Clockwork stores every request it profiles in full, which in long-running workers
+        // such as Octane can run the worker out of memory, so it is only loaded outside them.
+        if (!$this->runningInOctane()) {
+            $this->app->register(ClockworkServiceProvider::class);
+        }
 
         $this->mergeIdeHelperConfig();
 
@@ -40,6 +45,14 @@ class Extension extends BaseExtension
                 Debugbar::disable();
             }
         });
+    }
+
+    /**
+     * Octane sets LARAVEL_OCTANE in the environment of its worker processes (FrankenPHP, Swoole, RoadRunner).
+     */
+    protected function runningInOctane(): bool
+    {
+        return (bool)env('LARAVEL_OCTANE', false);
     }
 
     protected function mergeIdeHelperConfig(): void
